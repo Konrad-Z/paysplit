@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'core/theme/app_theme.dart';
+import 'features/auth/login_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -19,12 +20,7 @@ class PaySplitApp extends StatelessWidget {
     return MaterialApp(
       title: 'PaySplit',
       theme: AppTheme.light,
-      // darkTheme: AppTheme.dark,  // uncomment when ready
-      home: const Scaffold(
-        body: Center(
-          child: Text('PaySplit is running!'),
-        ),
-      ),
+      home: const LoginScreen(),
     );
   }
 }
